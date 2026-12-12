@@ -1,0 +1,62 @@
+{
+ "mode": "run",
+ "sync": "rw",
+ "policy": "writer",
+ "n": 12,
+ "n_w": 6,
+ "n_r": 6,
+ "capacity": 8192,
+ "duration_s": 10.012493900008849,
+ "python": "3.14.3",
+ "gil": true,
+ "switch_interval_s": 0.005,
+ "logical_cores": 12,
+ "write": {
+  "threads": 6,
+  "ops": 3626383,
+  "X": 362185.7886971392,
+  "x_per_thread": 60364.298116189864,
+  "p50_us": 2.0,
+  "p99_us": 4.3,
+  "h": 2.15,
+  "wait_max_ms": 760.5656,
+  "w": 0.8137968054085705,
+  "cv": 0.12223726452112671,
+  "cs_mean_us": 0.34352367083123875,
+  "per_thread_ops": [
+   628556,
+   675967,
+   700295,
+   564417,
+   577310,
+   479838
+  ]
+ },
+ "read": {
+  "threads": 6,
+  "ops": 0,
+  "X": 0.0,
+  "x_per_thread": 0.0,
+  "p50_us": 0.0,
+  "p99_us": 0.0,
+  "h": 0.0,
+  "wait_max_ms": 10012.4906,
+  "w": 0.9999996704109004,
+  "cv": 0.0,
+  "cs_mean_us": 0.0,
+  "per_thread_ops": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "X": 362185.7886971392,
+ "phi_w": 1.0,
+ "phi_r": 0.0,
+ "written_total": 4168578,
+ "read_violations": 0,
+ "problems": []
+}

@@ -1,0 +1,19 @@
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync global --out results/global_run1.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy fair --out results/rw_fair_run1.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync global --mode x1 --out results/x1_global_run1.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy fair --mode x1 --out results/x1_rw_fair_run1.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync global --out results/global_run2.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy fair --out results/rw_fair_run2.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync global --mode x1 --out results/x1_global_run2.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy fair --mode x1 --out results/x1_rw_fair_run2.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync global --out results/global_run3.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy fair --out results/rw_fair_run3.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync global --mode x1 --out results/x1_global_run3.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy fair --mode x1 --out results/x1_rw_fair_run3.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy reader --out results/rw_reader_run1.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy reader --out results/rw_reader_run2.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy reader --out results/rw_reader_run3.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy writer --out results/rw_writer_run1.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy writer --out results/rw_writer_run2.json
+D:\maksLabs\lab5\.venv\Scripts\python.exe -X utf8 bench.py --sync rw --policy writer --out results/rw_writer_run3.json
+DONE

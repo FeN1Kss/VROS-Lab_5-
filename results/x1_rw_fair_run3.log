@@ -1,0 +1,3 @@
+{"mode": "x1", "sync": "rw", "policy": "fair", "n": 12, "n_w": 6, "n_r": 6, "capacity": 8192, "duration_s": 10.007483099994715, "python": "3.14.3", "gil": true, "switch_interval_s": 0.005, "logical_cores": 12, "X": 258592.59257718522, "written_total": 2878664, "problems": []}
+write {'threads': 1, 'ops': 1293930, 'X': 129296.2463, 'x_per_thread': 129296.2463, 'p50_us': 2.1, 'p99_us': 3.9, 'h': 1.8571, 'wait_max_ms': 0.0, 'w': 0.1257, 'cv': 0.0, 'cs_mean_us': 0.376} [1293930]
+read {'threads': 1, 'ops': 1293931, 'X': 129296.3463, 'x_per_thread': 129296.3463, 'p50_us': 3.7, 'p99_us': 7.2, 'h': 1.9459, 'wait_max_ms': 0.0, 'w': 0.1387, 'cv': 0.0, 'cs_mean_us': 1.8837} [1293931]
